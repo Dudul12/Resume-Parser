@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Resume Parser</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  
+  <div class="left">
+    <h1>📄 Resume Parser</h1>
+    <p class="subtitle">Upload resume & analyze for Python/Data role</p>
+
+    
+    <textarea id="jobDesc" style="display:none;">
+python sql pandas numpy data analysis data science machine learning visualization
+    </textarea>
+
+    <input type="file" id="resume">
+
+    <button onclick="analyze()">Analyze Resume</button>
+  </div>
+
+  
+  <div class="right">
+    <h2>Match Score (0–100)</h2>
+
+    <div class="progress-bar">
+      <div id="progress"></div>
+    </div>
+
+    <h3 id="scoreText">0 / 100</h3>
+
+    <div class="info">
+      <p><strong>Email:</strong> <span id="email">-</span></p>
+      <p><strong>Skills:</strong> <span id="skills">-</span></p>
+      <p><strong>Education:</strong> <span id="education">-</span></p>
+      <p><strong>Projects:</strong> <span id="projects">-</span></p>
+      <p><strong>Certificates:</strong> <span id="certificates">-</span></p>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
